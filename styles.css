@@ -187,12 +187,8 @@ a { color: var(--teal); }
 .section--tint { background: var(--ivory-2); }
 .section--contact { background: linear-gradient(180deg, var(--ivory) 0%, #FFEDE6 100%); }
 
-.about__grid { display: grid; gap: 36px; align-items: center; }
-.about__figure { margin: 0; }
-.about__figure img {
-  width: 100%; border-radius: var(--radius);
-  box-shadow: 14px 14px 0 0 rgba(246, 196, 83, 0.45);
-}
+.about__grid { display: block; }
+.about__grid > div { max-width: 62ch; }
 
 .ticks { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
 .ticks li { position: relative; padding-inline-start: 34px; color: var(--ink-2); font-size: 15.5px; }
@@ -283,7 +279,6 @@ a { color: var(--teal); }
 
 @media (min-width: 900px) {
   .hero__grid { grid-template-columns: 1.1fr 0.9fr; gap: 56px; }
-  .about__grid { grid-template-columns: 0.85fr 1.15fr; gap: 56px; }
 }
 
 @media (max-width: 859px) {
