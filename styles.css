@@ -304,3 +304,41 @@ a { color: var(--teal); }
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
 }
+
+/* ---------- language switch ---------- */
+html[data-lang="en"] .lang--ar { display: none; }
+html:not([data-lang="en"]) .lang--en { display: none; }
+
+.nav__actions { display: flex; align-items: center; gap: 8px; }
+
+.langswitch {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 40px; min-width: 46px; padding: 0 14px;
+  border: 1px solid rgba(15, 76, 92, 0.35); border-radius: 999px;
+  background: transparent; color: var(--teal);
+  font-family: var(--body); font-weight: 700; font-size: 13px;
+  letter-spacing: 0.02em; cursor: pointer; white-space: nowrap;
+  transition: background .18s ease, border-color .18s ease;
+}
+.langswitch:hover { background: rgba(15, 76, 92, 0.07); }
+.langswitch:active { background: rgba(15, 76, 92, 0.12); }
+
+/* ---------- english typography ---------- */
+.lang--en {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.75;
+}
+.lang--en h1, .lang--en h2, .lang--en h3, .lang--en .footer__brand {
+  font-family: var(--latin);
+  letter-spacing: -0.005em;
+}
+.lang--en .stats__item dd strong { font-family: var(--latin); }
+.lang--en .eyebrow { letter-spacing: 0.14em; }
+.lang--en .lead { line-height: 1.8; }
+.lang--en .brand__text { letter-spacing: 0.16em; }
+
+@media (max-width: 430px) {
+  .brand__text { font-size: 11.5px; letter-spacing: 0.1em; }
+  .langswitch { padding: 0 11px; font-size: 12px; min-width: 42px; }
+  .nav__inner { padding: 8px 8px 8px 14px; }
+}

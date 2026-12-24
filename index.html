@@ -14,11 +14,25 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F4C5C'/%3E%3Ctext x='32' y='45' font-family='serif' font-size='36' font-weight='700' text-anchor='middle' fill='%23FFF8EE'%3EN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700;900&family=Inter:wght@400;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>
+(function () {
+  try {
+    if (localStorage.getItem('nour-lang') === 'en') {
+      document.documentElement.setAttribute('data-lang', 'en');
+      document.documentElement.lang = 'en';
+      document.documentElement.dir = 'ltr';
+    }
+  } catch (e) {}
+})();
+</script>
 <noscript><style>.nav__links{display:flex !important}@media (max-width:859px){.nav__toggle{display:none}.nav__links{position:static;flex-direction:row;flex-wrap:wrap;background:none;border:0;box-shadow:none;padding:0}}</style></noscript>
 </head>
 <body>
+
+<!-- ============ ARABIC ============ -->
+<div class="lang lang--ar" lang="ar" dir="rtl">
 
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 
@@ -28,17 +42,20 @@
       <span class="brand__mark" aria-hidden="true">N</span>
       <span class="brand__text">NOUMAD <b>MARKETING</b></span>
     </a>
-    <nav class="nav__links" id="navLinks" aria-label="أقسام الصفحة">
-      <a href="#about">نبذة</a>
-      <a href="#services">الخدمات</a>
-      <a href="#work">شغلي</a>
-      <a href="#experience">الخبرة</a>
-      <a href="#faq">أسئلة</a>
-      <a class="btn btn--sm" href="#contact">تواصل</a>
-    </nav>
-    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="القائمة">
-      <span></span><span></span><span></span>
-    </button>
+    <div class="nav__actions">
+      <button class="langswitch" type="button" data-lang-switch aria-label="Switch to English" lang="en">EN</button>
+      <nav class="nav__links" aria-label="أقسام الصفحة">
+        <a href="#about">نبذة</a>
+        <a href="#services">الخدمات</a>
+        <a href="#work">شغلي</a>
+        <a href="#experience">الخبرة</a>
+        <a href="#faq">أسئلة</a>
+        <a class="btn btn--sm" href="#contact">تواصل</a>
+      </nav>
+      <button class="nav__toggle" aria-expanded="false" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
@@ -160,7 +177,7 @@
       <h2>أسئلة بتتكرر</h2>
       <details class="qa" open>
         <summary>بتشتغل على أنهي منصات؟</summary>
-        <p>ميتا أساسًا: فيسبوك وإنستجرام. وعندي أساسيات <bdi>Google Ads</bdi> و<bdi>Google Analytics</bdi>، وبشتغل على شوبيفاي وووردبريس للمتاجر.</p>
+        <p>ميتا أساسًا: فيسبوك وإنستجرام. وعندي أساسيات <bdi>Google Ads</bdi>، ومتابعة الأرقام بـ<bdi>Google Analytics</bdi>. وبشتغل على شوبيفاي وووردبريس للمتاجر.</p>
       </details>
       <details class="qa">
         <summary>بتشتغل بالعربي والإنجليزي؟</summary>
@@ -198,9 +215,201 @@
       <p class="footer__brand">نور عماد <span aria-hidden="true">·</span> <bdi>NOUMAD MARKETING</bdi></p>
       <p class="footer__tag">حملة واحدة. هدف واحد. نتيجة تتقاس.</p>
     </div>
-    <p class="footer__meta">© <span id="year">2026</span> نور عماد — القاهرة. آخر تحديث للصفحة: ٢٤ ديسمبر ٢٠٢٦.</p>
+    <p class="footer__meta">© <span class="js-year">2026</span> نور عماد — القاهرة. آخر تحديث للصفحة: ٢٤ ديسمبر ٢٠٢٦.</p>
   </div>
 </footer>
+
+</div>
+
+<!-- ============ ENGLISH ============ -->
+<div class="lang lang--en" lang="en" dir="ltr">
+
+<a class="skip" href="#en-main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#en-top" aria-label="Nour Emad — home">
+      <span class="brand__mark" aria-hidden="true">N</span>
+      <span class="brand__text">NOUMAD <b>MARKETING</b></span>
+    </a>
+    <div class="nav__actions">
+      <button class="langswitch" type="button" data-lang-switch aria-label="التبديل إلى العربية" lang="ar">العربية</button>
+      <nav class="nav__links" aria-label="Page sections">
+        <a href="#en-about">About</a>
+        <a href="#en-services">Services</a>
+        <a href="#en-work">Work</a>
+        <a href="#en-experience">Experience</a>
+        <a href="#en-faq">FAQ</a>
+        <a class="btn btn--sm" href="#en-contact">Contact</a>
+      </nav>
+      <button class="nav__toggle" aria-expanded="false" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="en-main">
+
+  <section class="hero" id="en-top">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow">Media buyer and digital marketer, Cairo</p>
+        <h1>One campaign. One goal.<br><span class="hl">Results you can measure.</span></h1>
+        <p class="lead">I'm Nour Emad. I run Meta ads for brands, online stores and academies: targeting the right audience, managing the budget, and optimising every week toward what actually converts.</p>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/201119897024?text=Hi%20Nour%2C%20I%20saw%20your%20site%20and%20I%27d%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener">Message me on WhatsApp</a>
+          <a class="btn btn--ghost" href="#en-work">See my work</a>
+        </div>
+        <dl class="stats">
+          <div class="stats__item"><dt>Experience</dt><dd><strong>5+</strong> years in digital marketing</dd></div>
+          <div class="stats__item"><dt>Best result</dt><dd><strong>6,928</strong> message conversations from one campaign</dd></div>
+          <div class="stats__item"><dt>Campaign budget</dt><dd><strong>EGP 300</strong> per day</dd></div>
+        </dl>
+      </div>
+      <figure class="hero__figure">
+        <img src="assets/nour-portrait.jpg" width="760" height="760" alt="Nour Emad in a black jacket, arms crossed, on a light background" fetchpriority="high" decoding="async">
+        <figcaption>Nour Emad — Cairo</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="en-about">
+    <div class="wrap about__grid">
+      <figure class="about__figure">
+        <img src="assets/nour-full.jpg" width="760" height="760" alt="Nour Emad standing in a black jacket with his arms crossed" loading="lazy" decoding="async">
+      </figure>
+      <div>
+        <p class="eyebrow">About</p>
+        <h2>Who I am</h2>
+        <p>I spent three years as e-commerce marketing manager at <bdi>Egplast</bdi>, and before that I built websites and handled business development for online stores. Since 2025 I have been freelancing on Meta campaigns, and I am open to full-time remote roles too.</p>
+        <ul class="ticks">
+          <li>Advanced Meta advertising: targeting, budgets and continuous optimisation.</li>
+          <li>Lead and booking generation, not likes for their own sake.</li>
+          <li>E-commerce marketing on Shopify and WordPress.</li>
+          <li>Reporting from the campaign's own numbers, not opinion.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="en-services">
+    <div class="wrap">
+      <p class="eyebrow">Services</p>
+      <h2>Three ways I can help</h2>
+      <div class="cards">
+        <article class="card">
+          <p class="card__label">Paid campaigns</p>
+          <h3>Meta campaign management</h3>
+          <p>One campaign with one objective: audience targeting, budget distribution, ad copy, and weekly optimisation toward what performs.</p>
+          <a class="card__link" href="#en-contact">Ask about this service <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="card">
+          <p class="card__label">Leads and bookings</p>
+          <h3>Lead and booking generation</h3>
+          <p>Campaigns built around a message or a booking: from the ad through to the conversation that turns into a customer, with cost per lead tracked.</p>
+          <a class="card__link" href="#en-contact">Ask about this service <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="card">
+          <p class="card__label">Online stores</p>
+          <h3>E-commerce marketing</h3>
+          <p>From product presentation and store setup on Shopify or WordPress, through to sales campaigns and ad content.</p>
+          <a class="card__link" href="#en-contact">Ask about this service <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="en-work">
+    <div class="wrap">
+      <p class="eyebrow">Selected work</p>
+      <h2>Real work, real numbers</h2>
+      <div class="work">
+        <article class="work__item">
+          <h3>Masters Swimming Academy</h3>
+          <p>A Meta booking campaign on a budget of EGP 300 per day that produced <strong>6,928 message conversations</strong>.</p>
+        </article>
+        <article class="work__item">
+          <h3><bdi>Talents R Us Sports Academy</bdi></h3>
+          <p>Ad content, seasonal campaigns and offers for the academy.</p>
+        </article>
+        <article class="work__item">
+          <h3><bdi>Egplast</bdi></h3>
+          <p>Ran e-commerce and digital channel marketing from 2022 to 2025.</p>
+        </article>
+      </div>
+      <p class="fine">The 6,928 figure comes from the swimming academy's own campaign report. No estimated numbers on this page.</p>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="en-experience">
+    <div class="wrap">
+      <p class="eyebrow">Experience</p>
+      <h2>Career path</h2>
+      <ul class="timeline">
+        <li><span class="timeline__role">Digital marketing and media buying — freelance</span><span class="timeline__note">Meta campaigns: messages, leads and bookings</span><span class="timeline__date">2025 to now</span></li>
+        <li><span class="timeline__role">E-commerce marketing manager — <bdi>Egplast</bdi></span><span class="timeline__note">Campaigns, content, store and channel management</span><span class="timeline__date">2022 to 2025</span></li>
+        <li><span class="timeline__role">Web designer — <bdi>Zvendo</bdi></span><span class="timeline__note">Store website design and management</span><span class="timeline__date">2022</span></li>
+        <li><span class="timeline__role">Business development — <bdi>Business Bombers</bdi></span><span class="timeline__note">Online stores and product catalogues</span><span class="timeline__date">2021</span></li>
+      </ul>
+      <ul class="meta">
+        <li><span class="meta__k">Tools</span><bdi>Meta Ads Manager · Canva · Shopify · WordPress</bdi></li>
+        <li><span class="meta__k">Basics</span><bdi>Google Ads · Google Analytics</bdi></li>
+        <li><span class="meta__k">Education</span>BA in Physical Education, Helwan University, 2008</li>
+        <li><span class="meta__k">Certificate</span>ITIDA, Information Technology Industry Development Agency</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="en-faq">
+    <div class="wrap wrap--narrow">
+      <p class="eyebrow">FAQ</p>
+      <h2>Frequently asked questions</h2>
+      <details class="qa" open>
+        <summary>Which platforms do you work on?</summary>
+        <p>Meta primarily: Facebook and Instagram. I have working basics in <bdi>Google Ads</bdi> and track numbers with <bdi>Google Analytics</bdi>. I also work on Shopify and WordPress for online stores.</p>
+      </details>
+      <details class="qa">
+        <summary>Do you work in Arabic and English?</summary>
+        <p>Yes, both: ads, content and reporting.</p>
+      </details>
+      <details class="qa">
+        <summary>Do you work remotely?</summary>
+        <p>Yes, from Cairo, and all of the work is remote. I have worked with a company and academies in Egypt, and I am open to clients in the Gulf.</p>
+      </details>
+      <details class="qa">
+        <summary>How do we start?</summary>
+        <p>Message me on WhatsApp with your goal and monthly budget, and I will come back with the plan and the first step.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section section--contact" id="en-contact">
+    <div class="wrap wrap--narrow contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's talk</h2>
+      <p class="lead">WhatsApp is the fastest route. If you would rather see my work first, Facebook and LinkedIn are below.</p>
+      <div class="actions actions--center">
+        <a class="btn" href="https://wa.me/201119897024?text=Hi%20Nour%2C%20I%20saw%20your%20site%20and%20I%27d%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener">Message me on WhatsApp</a>
+        <a class="btn btn--ghost" href="https://www.facebook.com/nouremad.marketing" target="_blank" rel="noopener">Facebook page</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/nour-emad-7a88411b1" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div>
+      <p class="footer__brand">Nour Emad <span aria-hidden="true">·</span> <bdi>NOUMAD MARKETING</bdi></p>
+      <p class="footer__tag">One campaign. One goal. Results you can measure.</p>
+    </div>
+    <p class="footer__meta">© <span class="js-year">2026</span> Nour Emad — Cairo. Page last updated 24 December 2026.</p>
+  </div>
+</footer>
+
+</div>
 
 <script src="app.js" defer></script>
 </body>
